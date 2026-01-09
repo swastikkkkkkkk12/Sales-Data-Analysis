@@ -1,0 +1,6 @@
+OrderID,Date,Product,Category,Region,Sales,Quantity
+1001,2026-01-01,Laptop,Electronics,East,1200,2
+1002,2026-01-02,Headphones,Electronics,West,150,5
+1003,2026-01-02,Chair,Furniture,South,300,3
+1004,2026-01-03,Table,Furniture,North,450,1
+1005,2026-01-03,Phone,Electronics,East,700,4
