@@ -29,7 +29,6 @@ plt.xlabel('Month')
 plt.ylabel('Sales')
 plt.grid(True)
 plt.show()
-
 # Sales by Region
 plt.figure(figsize=(8,5))
 sns.barplot(x='Region', y='Sales', data=data, estimator=sum)
